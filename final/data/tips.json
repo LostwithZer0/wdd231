@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Gather wood",
+    "category": "Gathering",
+    "difficulty": "Beginner",
+    "summary": "Punch logs to craft planks and tools.",
+    "details": "Craft a crafting table from four planks."
+  },
+  {
+    "id": 2,
+    "title": "Make stone tools",
+    "category": "Gathering",
+    "difficulty": "Beginner",
+    "summary": "Upgrade wooden tools with cobblestone.",
+    "details": "Use a wooden pickaxe to mine stone."
+  },
+  {
+    "id": 3,
+    "title": "Build shelter",
+    "category": "Building",
+    "difficulty": "Beginner",
+    "summary": "Create a secure shelter before night.",
+    "details": "Add a door and torches to keep hostile mobs outside."
+  },
+  {
+    "id": 4,
+    "title": "Find food",
+    "category": "Gathering",
+    "difficulty": "Beginner",
+    "summary": "Collect food to maintain hunger.",
+    "details": "Cook raw meat in a furnace for better hunger recovery."
+  },
+  {
+    "id": 5,
+    "title": "Craft torches",
+    "category": "Building",
+    "difficulty": "Beginner",
+    "summary": "Light dark areas with torches.",
+    "details": "Combine coal or charcoal with sticks."
+  },
+  {
+    "id": 6,
+    "title": "Make a bed",
+    "category": "Building",
+    "difficulty": "Beginner",
+    "summary": "Sleep through the night when safe.",
+    "details": "Use three matching wool blocks and three planks."
+  },
+  {
+    "id": 7,
+    "title": "Carry a shield",
+    "category": "Combat",
+    "difficulty": "Intermediate",
+    "summary": "Block many incoming attacks.",
+    "details": "Craft a shield with planks and an iron ingot."
+  },
+  {
+    "id": 8,
+    "title": "Mine safely",
+    "category": "Exploration",
+    "difficulty": "Beginner",
+    "summary": "Avoid digging straight down.",
+    "details": "Use a staircase to descend and carry blocks for emergencies."
+  },
+  {
+    "id": 9,
+    "title": "Start a farm",
+    "category": "Gathering",
+    "difficulty": "Beginner",
+    "summary": "Grow renewable food near your base.",
+    "details": "Plant seeds on hydrated farmland with sufficient light."
+  },
+  {
+    "id": 10,
+    "title": "Save coordinates",
+    "category": "Exploration",
+    "difficulty": "Beginner",
+    "summary": "Record your base location.",
+    "details": "Use coordinates or landmarks to navigate back home."
+  },
+  {
+    "id": 11,
+    "title": "Bring a water bucket",
+    "category": "Exploration",
+    "difficulty": "Intermediate",
+    "summary": "Carry water for emergencies.",
+    "details": "Water can help extinguish fire and turn lava into safer blocks in the Overworld."
+  },
+  {
+    "id": 12,
+    "title": "Smelt iron",
+    "category": "Gathering",
+    "difficulty": "Beginner",
+    "summary": "Turn raw iron into ingots.",
+    "details": "Use a furnace and fuel to smelt raw iron."
+  },
+  {
+    "id": 13,
+    "title": "Prepare for caves",
+    "category": "Exploration",
+    "difficulty": "Intermediate",
+    "summary": "Pack food, torches and spare tools.",
+    "details": "Leave valuables at home and mark your route."
+  },
+  {
+    "id": 14,
+    "title": "Protect your base",
+    "category": "Building",
+    "difficulty": "Intermediate",
+    "summary": "Use fences and lighting around your home.",
+    "details": "Check dark corners where hostile mobs could spawn."
+  },
+  {
+    "id": 15,
+    "title": "Prepare for the Nether",
+    "category": "Combat",
+    "difficulty": "Intermediate",
+    "summary": "Bring armor, food and spare blocks.",
+    "details": "Wear a piece of gold armor to avoid provoking most piglins by proximity."
+  }
+]
